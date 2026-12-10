@@ -1,0 +1,10 @@
+{
+  "name": "lari-cahyo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web app (PWA) plan lari, data Strava/COROS, dan alarm latihan.",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
